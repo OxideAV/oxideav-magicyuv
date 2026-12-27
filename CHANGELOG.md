@@ -6,6 +6,12 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.0.9](https://github.com/OxideAV/oxideav-magicyuv/compare/v0.0.8...v0.0.9) - 2026-12-27
+
+### Other
+
+- Require oxideav-core 0.3
+
 ## [0.0.8](https://github.com/OxideAV/oxideav-magicyuv/compare/v0.0.7...v0.0.8) - 2026-11-21
 
 ### Other
