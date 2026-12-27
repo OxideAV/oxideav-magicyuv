@@ -26,7 +26,7 @@ registry = ["dep:oxideav-core"]
 trace = []
 
 [dependencies]
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 
 [dev-dependencies]
 criterion = "0.5"
